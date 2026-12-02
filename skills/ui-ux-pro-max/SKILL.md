@@ -241,3 +241,15 @@ Then synthesize the design system + detailed searches and implement.
 ## Before Delivering App UI
 
 Read `references/pro-rules.md` and run through its canonical Pre-Delivery Checklist. It covers icon/visual-element discipline, interaction feedback, light/dark contrast, safe-area layout, and accessibility — scoped to native/mobile app UI (iOS/Android/React Native/Flutter).
+
+---
+
+## Kasona additions (local, not upstream)
+
+This section and the files it names are ours; everything above is upstream `ec59711`. What changed against upstream and why: [UPSTREAM.md](UPSTREAM.md).
+
+- **Motion sources:** which site to use for inspiration, ready-made components, motion prompts or taste (Prompt Motion, Eyecandy, React Bits, MotionSites, Savee, Motionographer): [references/motion-sources.md](references/motion-sources.md). Check any borrowed movement against §7 Animation above before shipping it.
+- **Real-world inspiration:** [20 Best AI Websites](https://palle.substack.com/p/the-20-best-ai-websites) for AI product landing pages. Not a searchable domain; browse by hand.
+- **Reviewing screens from a video:** the K3 skill `app-video-auswertung` (repo Kasonaops/k3-content, `03_Creation_Skills/4_Video/app-video-auswertung/references/ux-pruefung.md`) uses the rule IDs of this skill to judge contrast, hierarchy, target size and motion from video stills.
+- **Brand rules win:** for ImmoAlpha and Kasona products, the brand style guides decide colours and fonts; use this skill for structure, accessibility and interaction rules, and flag a brand colour that fails `color-contrast` instead of silently changing it.
+- **Updates:** [references/checking-for-updates.md](references/checking-for-updates.md).
