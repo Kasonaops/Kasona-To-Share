@@ -33,12 +33,15 @@ Agent skills following the `SKILL.md` convention.
 | error-handling-patterns | [SKILL.md](skills/error-handling-patterns/SKILL.md) | Robust error handling in agent workflows |
 | excalidraw-diagrams | [SKILL.md](skills/excalidraw-diagrams/SKILL.md) | Generate Excalidraw diagrams programmatically |
 | humanizing-text | [SKILL.md](skills/humanizing-text/SKILL.md) | Turn generic AI prose into natural language |
+| cinematic-deck | [SKILL.md](skills/cinematic-deck/SKILL.md) | Live keynote as one offline HTML file: WebGL scenes, click-driven beats, speaker notes. Needs Claude Code |
 | skill-searcher | [SKILL.md](skills/skill-searcher/SKILL.md) | Find the right skill in a library by semantic match |
 | ui-ux-pro-max | [SKILL.md](skills/ui-ux-pro-max/SKILL.md) | UI/UX reference: styles, palettes, fonts, 141 UX rules, motion presets, 23 stacks (upstream pin in UPSTREAM.md) |
 
 **error-handling-patterns references:** language-specific patterns for [Go](skills/error-handling-patterns/references/go-patterns.md) · [Python](skills/error-handling-patterns/references/python-patterns.md) · [Rust](skills/error-handling-patterns/references/rust-patterns.md) · [TypeScript](skills/error-handling-patterns/references/typescript-patterns.md)
 
 **excalidraw-diagrams:** [examples](skills/excalidraw-diagrams/examples/) (api-flow, cicd-pipeline, user-registration) · [generators](skills/excalidraw-diagrams/diagrams-workflows/)
+
+**cinematic-deck references:** [brand-integration](skills/cinematic-deck/references/brand-integration.md) · [lessons](skills/cinematic-deck/references/lessons.md) · [inspiration](skills/cinematic-deck/references/inspiration.md) · [dramaturgy](skills/cinematic-deck/references/dramaturgy.md) · [scene-api](skills/cinematic-deck/references/scene-api.md) · [techniques](skills/cinematic-deck/references/techniques.md) · [transitions](skills/cinematic-deck/references/transitions.md) · [workflow](skills/cinematic-deck/references/workflow.md) · worked scene: [signal-filter](skills/cinematic-deck/examples/signal-filter.js) · `template/` is the project copied per talk, `scripts/` scaffolds and checks it
 
 **ui-ux-pro-max:** [quick-reference](skills/ui-ux-pro-max/references/quick-reference.md) · [pro-rules](skills/ui-ux-pro-max/references/pro-rules.md) · [motion-sources](skills/ui-ux-pro-max/references/motion-sources.md) · [checking-for-updates](skills/ui-ux-pro-max/references/checking-for-updates.md) · [UPSTREAM](skills/ui-ux-pro-max/UPSTREAM.md) · [cloning_website](skills/ui-ux-pro-max/cloning_website.md) · [antigravity-skills-creator](skills/ui-ux-pro-max/antigravity-skills-creator.md) · `data/` holds the style, palette, typography, motion and stack CSVs · `scripts/` holds the search and design-system helpers
 

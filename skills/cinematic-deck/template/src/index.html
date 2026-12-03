@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>%TITLE%</title>
+<style>
+%FONTS%
+html,body{margin:0;height:100%;background:#000;overflow:hidden;cursor:default}
+#stage{display:block;width:100vw;height:100vh;touch-action:none}
+#loader{position:fixed;inset:0;display:grid;place-items:center;background:#000;z-index:5}
+#loader div{width:180px;height:1px;background:rgba(255,255,255,.15);overflow:hidden}
+#loader i{display:block;height:100%;background:#fff;transform:scaleX(0);transform-origin:left;transition:transform .3s}
+#gate{position:fixed;inset:0;display:grid;place-content:center;gap:18px;text-align:center;background:#000;color:#fff;z-index:4;cursor:pointer;transition:opacity .8s;font-family:system-ui,-apple-system,"Segoe UI",sans-serif}
+#gate.off{opacity:0;pointer-events:none}
+#gate h1{font-weight:500;font-size:clamp(20px,2.4vw,34px);margin:0;letter-spacing:-.01em}
+#gate p{margin:0;font-size:13px;letter-spacing:.14em;text-transform:uppercase;opacity:.5}
+#hud{position:fixed;left:0;right:0;bottom:0;display:flex;align-items:center;gap:18px;padding:0 2.2vw 1.6vw;font:500 11px/1 ui-monospace,"SF Mono",Menlo,monospace;letter-spacing:.12em;text-transform:uppercase;pointer-events:none;transition:opacity .4s,color .6s;z-index:2}
+#hud .l{flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#hud .c{display:flex;gap:5px}
+#hud .c b{width:5px;height:5px;border-radius:50%;background:currentColor;opacity:.3}
+#hud .c b.on{opacity:1}
+#hud .r{font-variant-numeric:tabular-nums}
+#notes{position:fixed;left:2vw;right:2vw;bottom:4vw;max-width:900px;margin:auto;background:rgba(10,10,10,.88);color:#eee;border:1px solid #333;border-radius:10px;padding:16px 22px;font:16px/1.45 system-ui,sans-serif;display:none;z-index:3}
+#notes.on{display:block}
+#notes h4{margin:0 0 6px;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:#999;font-weight:500}
+#notes p{margin:0}
+</style>
+</head>
+<body>
+<canvas id="stage"></canvas>
+<div id="loader"><div><i></i></div></div>
+<div id="gate"><h1></h1><p>Click or press any key</p></div>
+<div id="hud"><span class="l"></span><span class="c"></span><span class="r"></span></div>
+<div id="notes"></div>
+%SCRIPT%
+</body>
+</html>

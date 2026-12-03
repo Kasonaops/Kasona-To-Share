@@ -175,6 +175,19 @@ Choose a, b or c:
 > "write one and show it to me first"]. Make a 10-second test first, and tell me what I must label
 > or get consent for before I publish.
 
+### A live keynote that looks like a film (cinematic-deck skill, Claude Code only)
+
+- **You get:** one HTML file that you click through on stage or in a call: 3D and shader scenes, animated headlines, speaker notes, a presenter window. It works offline. It is not a video file.
+- **Prepare:** a rough idea of the talk (audience, length, the one sentence people should remember) and, if it is a pitch, the real numbers you want to show. Open an **empty folder** in Claude Code. It needs Node.js and asks before installing anything. For the check step it uses Google Chrome.
+- **Safety:** Claude shows you an outline first and builds nothing until you approve it. Every number gets a source caption, and anything that is only a picture is labelled "Illustration". Nothing is published.
+
+> Read this skill: https://github.com/Kasonaops/Kasona-To-Share/blob/main/skills/cinematic-deck/SKILL.md
+> and build a [number]-scene keynote about [topic] for [audience], about [minutes] minutes. Start with
+> the outline table and wait for my yes. If I have real numbers, I will give them to you with their
+> source and date. Never invent a figure.
+
+To start from a reference you like, add: "Here is a screen recording of a keynote I like. List its beats and the technique behind each one, then rebuild the idea from scratch with my content." Do not ask it to copy a deck.
+
 ### An onboarding tour for your web app (guided-tour pattern, Claude Code only)
 
 Open the folder that contains your app's code in Claude Code, then paste:
