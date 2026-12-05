@@ -1,0 +1,94 @@
+{
+  "_note": "Fictional example. Alex and both Acme products are made up. Replace every field with your own answers from the interview.",
+  "name": "Alex",
+  "fullName": "Alex Example",
+  "brandline": "Alex x Claude",
+  "cover": {
+    "tagline": "Nine months of building Acme Notes and Acme Ledger with Claude Code.",
+    "sources": "Numbers from my Claude Code logs and my own commits."
+  },
+  "start": { "date": "2026-03-02", "from": "copy and paste from a chat window" },
+  "window": { "since": "2026-06-01" },
+  "milestones": [
+    { "month": "2026-06", "text": "Stopped writing code by hand for new features." },
+    { "month": "2026-09", "text": "Hired the first engineer, who works the same way." }
+  ],
+  "growthCloser": "It started slow. Then it did not stop.",
+  "hoursNote": { "title": "Not in this number.", "text": "The automations that run at night use other models. Those hours come on top." },
+  "builtWith": { "headline": "Claude Code is one of the main tools behind", "note": "What runs inside the products is their own stack, picked per job." },
+  "dictation": {
+    "tool": "Voice dictation",
+    "headline": "I mostly talk to Claude.",
+    "tiles": [
+      { "value": 120000, "label": "words dictated" },
+      { "value": "95", "label": "words per minute" }
+    ]
+  },
+  "delegator": {
+    "headline": "I run Claude like a team.",
+    "agentsLabel": "agents put to work: subagents and parallel sessions",
+    "groups": { "GitHub": ["github"], "Database": ["postgres"], "Google Workspace": ["gmail", "calendar"] }
+  },
+  "builder": {
+    "headline": "Most people prompt. I build the machine.",
+    "tiles": [
+      { "value": 9, "label": "repositories" },
+      { "value": "12", "label": "custom skills" },
+      { "value": "1", "label": "MCP server of my own" },
+      { "value": "40+", "label": "database tables" }
+    ],
+    "foot": "Counted from my repositories on November 29, 2026."
+  },
+  "team": {
+    "headline": "Every department got its own bot.",
+    "count": 3,
+    "label": "internal agents",
+    "departments": [
+      { "name": "Support", "text": "Drafts replies from the help docs. A human approves." },
+      { "name": "Engineering", "text": "Answers questions about the codebase." },
+      { "name": "Management", "text": "A one-page KPI summary every Monday." }
+    ],
+    "closer": "An investment, yes. Customers feel it."
+  },
+  "value": { "framing": "Claude helps build the products. It does not run them: they run on their own stack, which is where the real costs are." },
+  "products": [
+    {
+      "name": "Acme Notes",
+      "url": "https://notes.example.com",
+      "cta": "Turn every meeting into a decision log.",
+      "slide": {
+        "eyebrow": "Acme Notes, one example",
+        "headline": "Meetings in, decisions out.",
+        "steps": [
+          { "label": "It listens", "text": "Joins the call or reads the transcript" },
+          { "label": "It sorts", "text": "Decisions, owners and dates, nothing else" },
+          { "label": "You get", "text": "One page you can forward" }
+        ],
+        "highlightLast": true,
+        "footer": "Plus a weekly digest of what is still open."
+      },
+      "colors": { "bg": "#0B1020", "fg": "#FFFFFF", "ac": "#7CC4FF" }
+    },
+    {
+      "name": "Acme Ledger",
+      "url": "https://ledger.example.com",
+      "cta": "Bookkeeping for freelancers, done while you work."
+    }
+  ],
+  "pattern": {
+    "kicker": "The same pattern, twice",
+    "headline": "First a picture you can check. Then a conversation.",
+    "steps": [
+      { "title": "Make it visible.", "text": "Every number and step on screen, so people can check the work." },
+      { "title": "Then make it talk.", "text": "One chat that answers with the chart or the document." }
+    ]
+  },
+  "persona": { "rule": "Use AI as much as possible, but always for a reason." },
+  "finale": { "kicker": "What all those hours are for", "headline": "Come see", "headline2": "what I built." },
+  "card": { "footer": "NOTES.EXAMPLE.COM  ·  LEDGER.EXAMPLE.COM" },
+  "sources": {
+    "dictation": "Typed in from the dictation app's own statistics page, November 29, 2026.",
+    "builder": "Repositories and skills counted by extra_stats.py; tables counted from migrations by hand.",
+    "team": "Inventory of live bots, November 29, 2026. Drafts and paused bots not counted."
+  }
+}

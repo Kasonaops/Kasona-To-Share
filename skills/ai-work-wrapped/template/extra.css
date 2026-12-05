@@ -1,0 +1,17 @@
+/* --- AI Work Wrapped additions on top of the claude-wrapped stylesheet --- */
+.bar2{transform-box:fill-box;transform-origin:bottom}
+.active .bar2{animation:grow 1.1s cubic-bezier(.2,.9,.2,1) both;animation-delay:var(--d)}
+@keyframes grow{from{transform:scaleY(0)}to{transform:none}}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:3cqw}
+.pcard{background:#fff;border-radius:4cqw;padding:3.4cqw 4cqw;display:flex;align-items:center;justify-content:center;box-shadow:0 1.2cqw 0 rgba(22,20,18,.12);min-height:20cqw}
+.pcard img{max-height:15cqw;width:auto!important;max-width:100%;object-fit:contain}
+.prod{display:grid;grid-template-columns:34cqw 1fr;gap:4cqw;align-items:center;margin-bottom:3.6cqw}
+.prod .pcard{height:24cqw}
+.ptxt{display:flex;flex-direction:column;gap:1.6cqw}
+.ptxt b{font-weight:800;font-size:4.6cqw;line-height:1.1;letter-spacing:-.02em}
+.plink{font:700 3.2cqw/1 var(--mono);color:var(--orange);text-decoration:underline;text-underline-offset:.7cqw;position:relative;z-index:35}
+/* reel mode: full-bleed 9:16 for video export */
+body.reel{display:block}
+body.reel .stage{height:100vh;width:100vw;aspect-ratio:auto;border-radius:0;box-shadow:none}
+body.reel .nav,body.reel .chrome .btns,body.reel .paused-ind,body.reel .start,body.reel #backdrop,body.reel .unofficial{display:none!important}
+body.reel .active .a,body.reel .active .pop{animation-delay:calc(var(--d,0s)*.55)}

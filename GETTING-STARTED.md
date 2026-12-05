@@ -188,6 +188,16 @@ Choose a, b or c:
 
 To start from a reference you like, add: "Here is a screen recording of a keynote I like. List its beats and the technique behind each one, then rebuild the idea from scratch with my content." Do not ask it to copy a deck.
 
+### Your own Spotify Wrapped for work (ai-work-wrapped skill, Claude Code only)
+
+- **You get:** a story page you tap through like Spotify Wrapped, a share card in four colours, and if you want, a narrated vertical video and a draft post. All files stay in a folder on your computer.
+- **Prepare:** you need to have worked in Claude Code for a while, since it reads that history. Have your code folders and, if you dictate, a screenshot of your dictation app's statistics at hand. Open an **empty folder** in Claude Code. It needs git and Node.js and asks before installing anything.
+- **Safety:** it reads only your own computer and uploads nothing. Claude interviews you about what the logs cannot show, asks where every number you type in comes from, and leaves out prompt text, folder names and client names. Nothing is published.
+
+> Read this skill: https://github.com/Kasonaops/Kasona-To-Share/blob/main/skills/ai-work-wrapped/SKILL.md
+> and make my AI Work Wrapped. Start with what my logs say, then ask me about the gaps, at most three
+> questions at a time.
+
 ### An onboarding tour for your web app (guided-tour pattern, Claude Code only)
 
 Open the folder that contains your app's code in Claude Code, then paste:

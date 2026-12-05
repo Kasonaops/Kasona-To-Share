@@ -33,6 +33,7 @@ Agent skills following the `SKILL.md` convention.
 | error-handling-patterns | [SKILL.md](skills/error-handling-patterns/SKILL.md) | Robust error handling in agent workflows |
 | excalidraw-diagrams | [SKILL.md](skills/excalidraw-diagrams/SKILL.md) | Generate Excalidraw diagrams programmatically |
 | humanizing-text | [SKILL.md](skills/humanizing-text/SKILL.md) | Turn generic AI prose into natural language |
+| ai-work-wrapped | [SKILL.md](skills/ai-work-wrapped/SKILL.md) | Spotify Wrapped for work: measures Claude Code logs and own commits, interviews you about the gaps, builds a story page, share card, optional narrated reel and post. Needs Claude Code |
 | cinematic-deck | [SKILL.md](skills/cinematic-deck/SKILL.md) | Live keynote as one offline HTML file: WebGL scenes, click-driven beats, speaker notes. Needs Claude Code |
 | skill-searcher | [SKILL.md](skills/skill-searcher/SKILL.md) | Find the right skill in a library by semantic match |
 | ui-ux-pro-max | [SKILL.md](skills/ui-ux-pro-max/SKILL.md) | UI/UX reference: styles, palettes, fonts, 141 UX rules, motion presets, 23 stacks (upstream pin in UPSTREAM.md) |
@@ -40,6 +41,8 @@ Agent skills following the `SKILL.md` convention.
 **error-handling-patterns references:** language-specific patterns for [Go](skills/error-handling-patterns/references/go-patterns.md) · [Python](skills/error-handling-patterns/references/python-patterns.md) · [Rust](skills/error-handling-patterns/references/rust-patterns.md) · [TypeScript](skills/error-handling-patterns/references/typescript-patterns.md)
 
 **excalidraw-diagrams:** [examples](skills/excalidraw-diagrams/examples/) (api-flow, cicd-pipeline, user-registration) · [generators](skills/excalidraw-diagrams/diagrams-workflows/)
+
+**ai-work-wrapped references:** [interview](skills/ai-work-wrapped/references/interview.md) · [honesty-and-privacy](skills/ai-work-wrapped/references/honesty-and-privacy.md) · [narration-and-post](skills/ai-work-wrapped/references/narration-and-post.md) · [UPSTREAM](skills/ai-work-wrapped/UPSTREAM.md) · fictional [example](skills/ai-work-wrapped/example/story.json) · `scripts/` measures, finds gaps and builds, `template/` holds the slides and share card
 
 **cinematic-deck references:** [brand-integration](skills/cinematic-deck/references/brand-integration.md) · [lessons](skills/cinematic-deck/references/lessons.md) · [inspiration](skills/cinematic-deck/references/inspiration.md) · [dramaturgy](skills/cinematic-deck/references/dramaturgy.md) · [scene-api](skills/cinematic-deck/references/scene-api.md) · [techniques](skills/cinematic-deck/references/techniques.md) · [transitions](skills/cinematic-deck/references/transitions.md) · [workflow](skills/cinematic-deck/references/workflow.md) · worked scene: [signal-filter](skills/cinematic-deck/examples/signal-filter.js) · `template/` is the project copied per talk, `scripts/` scaffolds and checks it
 

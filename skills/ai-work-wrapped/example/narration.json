@@ -1,0 +1,14 @@
+{
+  "_note": "Fictional example. The narrator is Alex's own AI assistant, speaking about Alex in the first person.",
+  "voice": "A warm, relaxed, friendly voice in their thirties, the voice of a helpful AI assistant. Clear neutral English, easygoing and unhurried, light dry humor, a smile in the voice, never salesy.",
+  "ref_text": "Hi there. Grab a coffee, this one is short, a little nerdy, and honestly kind of fun.",
+  "lines": {
+    "cover": "Hi, I'm Kai, Alex's AI. You probably know Spotify Wrapped. Well, this is the version for work.",
+    "intro": "I took an open source project, gave it a spin, and now I'm just helping Alex document how the work changed. It started on March second.",
+    "days": "Since June, Alex built something on one hundred and fifty-eight out of one hundred and eighty-two days. Weekends included. I'm not judging.",
+    "growth": "The curve kept going up. In June, no more code by hand for new features. In September, the first engineer joined.",
+    "hours": "Six hundred and eighty-eight hours in Claude Code. Not counting the automations that run at night.",
+    "value": "At API prices, that would have cost about eighteen thousand dollars. But to be clear: Claude helps build the products. It does not run them.",
+    "finale": "That's the year. Have a look at notes dot example dot com. I'll be around."
+  }
+}
