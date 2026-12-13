@@ -98,6 +98,7 @@ Eight patterns cover video. **Start with [choosing-a-video-approach](patterns/ch
 | Pattern | Purpose | Needs |
 | --- | --- | --- |
 | [guided-tour-pattern](patterns/guided-tour-pattern.md) | Interactive onboarding walkthrough: spotlight overlay, step data model, persistence | Claude Code, opened in your app's code folder |
+| [recorded-walkthrough-to-chat-bots](patterns/recorded-walkthrough-to-chat-bots.md) | A browser clicks through a demo account on its own and records a narrated walkthrough; a team bot in Telegram or Slack posts it, turns chat agreements into tracker tasks, runs acceptance by video (reply, reaction, silent acceptance) and a weekly digest. Uses: acceptance, sales follow-ups, release notes, onboarding, support | Claude Code, opened in your app's code folder. Needs Node.js, ffmpeg, a text to speech service and a bot account; Claude asks before installing |
 
 ## `prompts/`
 
